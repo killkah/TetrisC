@@ -72,8 +72,6 @@ int main(){
     struct Piece current = {0};
 
     while (1) {
-        COORD pos = {0, 0};
-        SetConsoleCursorPosition(GetStdHandle(STD_OUTPUT_HANDLE), pos);
         drawBoard(board, &current);
         Sleep(300);
 
